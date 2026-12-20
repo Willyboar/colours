@@ -1,11 +1,12 @@
 name = "colours"
 description = "A Gleam library for adding colours in terminal outputs."
 version = "0.3.0"
+gleam = ">= 1.14.0"
 licences = ["MIT"]
 repository = { type = "github", user = "Willyboar", repo = "colours" }
 
 [dependencies]
-gleam_stdlib = "~> 0.34 or ~> 1.0"
+gleam_stdlib = "~> 1.3.2"
 
 [dev-dependencies]
-gleeunit = "~> 1.0"
+gleeunit = "~> 1.11"
